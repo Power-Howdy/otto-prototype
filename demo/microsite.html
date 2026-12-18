@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pitch microsite (demo)</title>
+<style>
+  body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:#fff;background:#0b0b0c;min-height:100vh}
+  .wrap{max-width:900px;margin:0 auto;padding:80px 32px}
+  .eyebrow{text-transform:uppercase;letter-spacing:3px;font-size:12px;opacity:.6}
+  h1{font-size:54px;line-height:1.05;letter-spacing:-1.5px;margin:14px 0 22px}
+  p{font-size:19px;opacity:.85;max-width:640px}
+  .note{margin-top:60px;font-size:13px;opacity:.55}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="eyebrow">Prepared for <span id="who">you</span></div>
+    <h1>How we'd think about your next launch.</h1>
+    <p>Ask Otto about our work in your category. Verify your work email to see client names.</p>
+    <p class="note">Demo Squarespace-style microsite. Otto is embedded with one script tag; the signed link carries prospect, sector, tier and BD owner.</p>
+  </div>
+  <script>
+    // Greeting comes from the signed token server-side; this only decorates the page.
+    try {
+      const t = new URLSearchParams(location.search).get("link") || "";
+      const body = JSON.parse(atob(t.split(".")[0].replace(/-/g, "+").replace(/_/g, "/")));
+      document.getElementById("who").textContent = body.company;
+    } catch (_) {}
+  </script>
+  <script src="/widget/otto.js" data-open="true" defer></script>
+</body>
+</html>

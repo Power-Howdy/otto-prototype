@@ -1,0 +1,297 @@
+# ALL CLIENTS, BRANDS AND RESULTS BELOW ARE FICTIONAL DEMO DATA.
+# In the real build these records come from SharePoint via LLM-assisted extraction + human approval.
+
+- id: cs-onc-launch
+  title: "Quorvant lung cancer launch for Veridian Pharma"
+  year: 2025
+  client_name: Veridian Pharma
+  client_descriptor: a top-10 pharma company
+  client_parent_company: Veridian Holdings
+  client_domains: [veridian.test]
+  brand_name: Quorvant
+  brand_descriptor: a leading lung cancer brand
+  sector: Pharma
+  sub_sector: Oncology
+  offerings: [Campaign & Content, Frictionless Media]
+  challenge: "Veridian Pharma needed Quorvant to break through in a crowded non-small cell lung cancer market where HCPs already had trusted options."
+  approach: "We used Friction Mapping to find where oncologists stalled on the Quorvant story, then rebuilt the HCP campaign and media plan around those moments."
+  outcome: "Quorvant's share of voice roughly doubled in six months and HCP engagement rose 42%."
+  tier: 1
+  client_approval_on_file: true
+  competitor_list: [Marlowe Biosciences, Halcyon Therapeutics]
+  blinded:
+    title: "Oncology launch for a top-10 pharma company"
+    challenge: "A top-10 pharma company needed a new oncology brand to break through in a crowded market where HCPs already had trusted options."
+    approach: "We used Friction Mapping to find where specialists stalled on the brand story, then rebuilt the HCP campaign and media plan around those moments."
+    outcome: "Share of voice roughly doubled in six months and HCP engagement rose 42%."
+  metrics:
+    - id: sov
+      label: Share of voice
+      unit: "%"
+      value: 37
+      baseline: 18
+      period: "6 months post-launch"
+      series: [["Month 0", 18], ["Month 2", 24], ["Month 4", 31], ["Month 6", 37]]
+      tier: 0
+    - id: hcp_engagement
+      label: HCP engagement lift
+      unit: "%"
+      value: 42
+      period: "6 months post-launch"
+      tier: 0
+    - id: rx_intent
+      label: Prescribing intent among target HCPs
+      unit: "%"
+      value: 58
+      baseline: 41
+      period: "Wave 2 tracker"
+      tier: 2
+  assets: [pdf-onc-named, pdf-onc-blinded, vid-onc-named]
+  owner: Marketing
+  last_reviewed: "2026-10-01"
+
+- id: cs-rare-disease
+  title: "Pellidra rare disease awareness for Halcyon Therapeutics"
+  year: 2024
+  client_name: Halcyon Therapeutics
+  client_descriptor: a mid-size biotech company
+  client_domains: [halcyon-tx.test]
+  brand_name: Pellidra
+  brand_descriptor: a rare metabolic disease treatment
+  sector: Pharma
+  sub_sector: Rare disease
+  offerings: [Brand PR, Augmented Intelligence]
+  challenge: "Halcyon Therapeutics had an effective treatment, Pellidra, but most patients with the condition were never diagnosed."
+  approach: "We paired an earned-media program with AI-assisted analysis of patient forum language to reach undiagnosed patients and the clinicians who see them."
+  outcome: "The program earned 410M media impressions and helped grow the identified patient population 2.3x."
+  tier: 1
+  client_approval_on_file: true
+  competitor_list: []   # falls back to the sector default for Rare disease
+  blinded:
+    title: "Rare disease awareness for a biotech company"
+    challenge: "A biotech company had an effective rare disease treatment, but most patients with the condition were never diagnosed."
+    approach: "We paired an earned-media program with AI-assisted analysis of patient forum language to reach undiagnosed patients and the clinicians who see them."
+    outcome: "The program earned 410M media impressions and helped grow the identified patient population 2.3x."
+  metrics:
+    - id: impressions
+      label: Earned media impressions
+      unit: "M"
+      value: 410
+      period: "12 months"
+      tier: 0
+    - id: patients_identified
+      label: Identified patient population (multiple of baseline)
+      unit: "x"
+      value: 2.3
+      baseline: 1.0
+      period: "18 months"
+      tier: 2
+  assets: []
+  owner: Marketing
+  last_reviewed: "2026-06-12"
+
+- id: cs-corp-reputation
+  title: "Corporate reputation reset for Marlowe Biosciences"
+  year: 2025
+  client_name: Marlowe Biosciences
+  client_descriptor: a global biopharma company
+  client_domains: [marlowe-bio.test]
+  sector: Pharma
+  sub_sector: Oncology
+  offerings: [Corporate Communications]
+  challenge: "After a difficult year, Marlowe Biosciences needed to rebuild trust with employees, investors and policymakers."
+  approach: "We built a single corporate narrative, trained leaders as spokespeople and ran an always-on employee advocacy program."
+  outcome: "The company's reputation index rose from 61 to 74 in one year."
+  tier: 1
+  client_approval_on_file: true
+  competitor_list: [Veridian Pharma, Halcyon Therapeutics]
+  blinded:
+    title: "Corporate reputation reset for a global biopharma company"
+    challenge: "After a difficult year, a global biopharma company needed to rebuild trust with employees, investors and policymakers."
+    approach: "We built a single corporate narrative, trained leaders as spokespeople and ran an always-on employee advocacy program."
+    outcome: "The company's reputation index rose from 61 to 74 in one year."
+  metrics:
+    - id: rep_index
+      label: Reputation index
+      value: 74
+      baseline: 61
+      period: "12 months"
+      tier: 0
+    - id: advocacy_reach
+      label: Employee advocacy reach
+      unit: "M"
+      value: 3.4
+      period: "12 months"
+      tier: 2
+  assets: []
+  owner: Client Leadership
+  last_reviewed: "2026-09-20"
+
+- id: cs-snack-launch
+  title: "Snapleaf Crisps relaunch for Northwind Foods"
+  year: 2025
+  client_name: Northwind Foods
+  client_descriptor: a Fortune 500 food company
+  client_domains: [northwind-foods.test]
+  brand_name: Snapleaf Crisps
+  brand_descriptor: a national snack brand
+  sector: CPG
+  sub_sector: Snacks
+  offerings: [Campaign & Content, Frictionless Media]
+  challenge: "Northwind Foods' Snapleaf Crisps was losing younger shoppers to newer challenger brands."
+  approach: "We rebuilt the content system for social-first formats and moved media to always-on creator partnerships."
+  outcome: "Sales rose 12% over the campaign period while cost per engagement fell 38%."
+  tier: 1
+  client_approval_on_file: true
+  competitor_list: [Hollis & Grange Foods]
+  blinded:
+    title: "Snack brand relaunch for a Fortune 500 food company"
+    challenge: "A national snack brand was losing younger shoppers to newer challenger brands."
+    approach: "We rebuilt the content system for social-first formats and moved media to always-on creator partnerships."
+    outcome: "Sales rose 12% over the campaign period while cost per engagement fell 38%."
+  metrics:
+    - id: sales_lift
+      label: Sales lift
+      unit: "%"
+      value: 12
+      period: "Campaign period, 2025"
+      tier: 0
+    - id: cpe
+      label: Cost per engagement change
+      unit: "%"
+      value: -38
+      period: "Campaign period, 2025"
+      tier: 0
+  assets: [pdf-snack-blinded]
+  owner: Marketing
+  last_reviewed: "2026-08-02"
+
+- id: cs-home-care
+  title: "Gleamwell earned media program for Bramblecrest Home"
+  year: 2024
+  client_name: Bramblecrest Home
+  client_descriptor: a household products company
+  client_domains: [bramblecrest.test]
+  brand_name: Gleamwell
+  brand_descriptor: a home care brand
+  sector: CPG
+  sub_sector: Home care
+  offerings: [Brand PR]
+  challenge: "Bramblecrest Home wanted Gleamwell to own the conversation about cleaning without harsh chemicals."
+  approach: "We built a newsroom-style earned program with data stories and expert partners."
+  outcome: "Earned media value reached $8.1M in a year."
+  tier: 1
+  client_approval_on_file: false   # NOT cleared for named use -> blinded at every tier
+  competitor_list: []
+  blinded:
+    title: "Earned media program for a home care brand"
+    challenge: "A home care brand wanted to own the conversation about cleaning without harsh chemicals."
+    approach: "We built a newsroom-style earned program with data stories and expert partners."
+    outcome: "Earned media value reached $8.1M in a year."
+  metrics:
+    - id: emv
+      label: Earned media value
+      unit: "$M"
+      value: 8.1
+      period: "12 months"
+      tier: 0
+  assets: []
+  owner: Marketing
+  last_reviewed: "2026-02-14"
+
+- id: cs-ai-insights
+  title: "Augmented Intelligence insight engine for Corvane Health"
+  year: 2026
+  client_name: Corvane Health
+  client_descriptor: a large health company
+  client_domains: [corvane.test]
+  sector: Pharma
+  sub_sector: Health services
+  offerings: [Augmented Intelligence]
+  challenge: "Corvane Health's insights team took weeks to turn research into answers marketers could use."
+  approach: "We built an Augmented Intelligence workflow that drafts insight briefs from approved research, with human review at each step."
+  outcome: "Time to insight fell 70%."
+  tier: 1
+  client_approval_on_file: true
+  competitor_list: []
+  blinded:
+    title: "Augmented Intelligence insight engine for a health company"
+    challenge: "A large health company's insights team took weeks to turn research into answers marketers could use."
+    approach: "We built an Augmented Intelligence workflow that drafts insight briefs from approved research, with human review at each step."
+    outcome: "Time to insight fell 70%."
+  metrics:
+    - id: tti
+      label: Time to insight reduction
+      unit: "%"
+      value: 70
+      period: "First 6 months"
+      tier: 0
+  assets: []
+  owner: Marketing
+  last_reviewed: "2026-11-01"
+
+- id: cs-personal-care
+  title: "Lumen & Field skincare content system"
+  year: 2025
+  client_name: Lumen & Field
+  client_descriptor: a personal care company
+  client_domains: [lumenfield.test]
+  sector: CPG
+  sub_sector: Personal care
+  offerings: [Campaign & Content]
+  challenge: "Lumen & Field needed to produce ten times more content for retail partners without growing the team."
+  approach: "We built a modular content system with templated formats and an approval workflow."
+  outcome: "Content output rose 10x with faster approvals."
+  tier: 1
+  client_approval_on_file: true
+  competitor_list: [Bramblecrest Home]
+  blinded:
+    title: "Content system for a personal care company"
+    challenge: "A personal care company needed to produce ten times more content for retail partners without growing the team."
+    approach: "We built a modular content system with templated formats and an approval workflow."
+    outcome: "Content output rose 10x with faster approvals."
+  metrics:
+    - id: output
+      label: Content output (multiple of baseline)
+      unit: "x"
+      value: 10
+      baseline: 1
+      period: "12 months"
+      tier: 0
+    - id: retail_sales
+      label: Retail partner sales lift
+      unit: "%"
+      value: 9
+      period: "12 months"
+      tier: 1
+      approved_external: false   # internal only: must never be shown or charted
+  assets: []
+  owner: Marketing
+  last_reviewed: "2026-05-30"
+
+- id: cs-crisis-restricted
+  title: "Issues response for Veridian Pharma"
+  year: 2026
+  client_name: Veridian Pharma
+  client_descriptor: a top-10 pharma company
+  client_parent_company: Veridian Holdings
+  client_domains: [veridian.test]
+  sector: Pharma
+  sub_sector: Oncology
+  offerings: [Corporate Communications]
+  challenge: "Confidential issues-management engagement."
+  approach: "Confidential."
+  outcome: "Confidential."
+  tier: 2
+  client_approval_on_file: false
+  never_in_agent: true   # must never be retrievable at any tier
+  competitor_list: []
+  blinded:
+    title: "Restricted engagement"
+    challenge: "Restricted."
+    approach: "Restricted."
+    outcome: "Restricted."
+  metrics: []
+  assets: []
+  owner: Client Leadership
+  last_reviewed: "2026-12-01"

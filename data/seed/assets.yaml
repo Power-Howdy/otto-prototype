@@ -1,0 +1,41 @@
+# Approved asset library (SharePoint approval list at launch). Fictional demo data.
+- id: pdf-onc-named
+  type: pdf
+  title: "Quorvant launch case study (Veridian Pharma)"
+  description: "Full launch story with results."
+  pages: 1
+  tier: 1
+  named: true
+  blinded_variant_id: pdf-onc-blinded
+  file: pdf-onc-named.pdf
+
+- id: pdf-onc-blinded
+  type: pdf
+  title: "Oncology launch case study"
+  description: "Launch story with results, client blinded."
+  pages: 1
+  tier: 0
+  named: false
+  file: pdf-onc-blinded.pdf
+
+- id: pdf-snack-blinded
+  type: pdf
+  title: "Snack brand relaunch case study"
+  description: "Social-first relaunch, client blinded."
+  pages: 1
+  tier: 0
+  named: false
+  file: pdf-snack-blinded.pdf
+
+- id: vid-onc-named
+  type: video
+  title: "Quorvant launch film"
+  description: "Three-minute film on the launch campaign."
+  tier: 1
+  named: true
+  url: ""   # Vimeo private embed in the real build (domain-restricted)
+  transcript: "This film covers how the team mapped friction in the HCP journey, rebuilt the campaign, and the launch results."
+  chapters:
+    - {title: "The challenge", start_seconds: 0}
+    - {title: "Friction Mapping", start_seconds: 45}
+    - {title: "Launch results", start_seconds: 130}

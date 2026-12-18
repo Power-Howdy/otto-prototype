@@ -1,0 +1,27 @@
+[project]
+name = "otto-prototype"
+version = "0.1.0"
+description = "Otto - grounded, confidentiality-safe chat agent for /prompt (vendor prototype)"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn>=0.30",
+  "pydantic>=2.8",
+  "pyyaml>=6",
+  "httpx>=0.27",
+  "anthropic>=0.40",
+  "tzdata>=2024.1",  # zoneinfo data on Windows
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["otto*"]

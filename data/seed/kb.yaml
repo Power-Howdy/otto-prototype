@@ -1,0 +1,66 @@
+# Approved knowledge-base entries (non-case-study). Offering copy is PLACEHOLDER for the demo;
+# the real build ingests /prompt's approved capabilities content from SharePoint.
+- id: kb-about
+  topic: about
+  title: "About /prompt"
+  text: "/prompt is a frontier agency for pharma, health and Fortune 500 brands. Its five offerings are Augmented Intelligence, Brand PR, Campaign & Content, Corporate Communications and Frictionless Media. Its brand promise is Outsmart. Outpace. Outdo."
+
+- id: kb-offering-ai
+  topic: offerings
+  title: "Augmented Intelligence"
+  text: "Augmented Intelligence applies AI to insight, content and decision workflows, with human review built in. (Placeholder copy for demo.)"
+
+- id: kb-offering-pr
+  topic: offerings
+  title: "Brand PR"
+  text: "Brand PR builds earned attention for brands through data stories, expert partners and newsroom-style programs. (Placeholder copy for demo.)"
+
+- id: kb-offering-content
+  topic: offerings
+  title: "Campaign & Content"
+  text: "Campaign & Content creates campaigns and modular content systems for HCP, consumer and retail audiences. (Placeholder copy for demo.)"
+
+- id: kb-offering-corp
+  topic: offerings
+  title: "Corporate Communications"
+  text: "Corporate Communications covers corporate narrative, leadership positioning, employee communications and reputation. (Placeholder copy for demo.)"
+
+- id: kb-offering-media
+  topic: offerings
+  title: "Frictionless Media"
+  text: "Frictionless Media plans and runs media around the moments where audiences stall, guided by Friction Mapping. (Placeholder copy for demo.)"
+
+- id: kb-friction-mapping
+  topic: methodology
+  title: "Friction Mapping"
+  text: "Friction Mapping is /prompt's method for finding the moments where an audience stalls on the way to a decision, then designing communications and media around those moments. (Placeholder copy for demo.)"
+
+- id: kb-awards
+  topic: awards
+  title: "Awards"
+  text: "/prompt was named Fierce Pharma 2025 Marketing Agency of the Year."
+
+- id: kb-pricing
+  topic: pricing
+  title: "Pricing approach"
+  text: "/prompt is flexible and adapts to each client's procurement needs and preferred commercial model. The default is flat-rate project pricing. Up to 50% of the estimated contract value can be put at risk against agreed performance objectives, and the risk works both ways: fees go down if objectives are missed and up if they are beaten. Illustrative example: on a project estimated at $100k, the final cost could be as low as $50k or as high as $150k depending on performance against the objectives."
+
+- id: kb-compliance
+  topic: faq
+  title: "Compliance and MLR"
+  text: "/prompt works within each client's medical, legal and regulatory (MLR) review process and builds review time into every plan. (Placeholder copy for demo.)"
+
+- id: kb-ai-governance
+  topic: faq
+  title: "AI governance and data security"
+  text: "/prompt uses AI with human review, does not use client data to train third-party models, and follows each client's data security requirements. (Placeholder copy for demo.)"
+
+- id: kb-team
+  topic: team
+  title: "Team"
+  text: "Pitch teams are led by a senior strategist and a client lead, with specialists from each offering. Named leadership bios are loaded from SharePoint in the real build. (Placeholder copy for demo.)"
+
+- id: kb-otto-name
+  topic: otto
+  title: "Why Otto"
+  text: "Otto is /prompt's AI agent. The name plays on the brand promise: Outsmart, Outpace, Outdo become Otto-smart, Otto-pace, Otto-do, and on the idea that we Otto work together."

@@ -1,0 +1,30 @@
+# Domain -> company override list (/prompt-maintained) + demo enrichment data. Fictional.
+# Unknown domains are treated as non-corporate (fail closed: stays blinded).
+companies:
+  - {name: Veridian Holdings, domains: [veridianholdings.test], classification: client_side, sector: Pharma}
+  - {name: Veridian Pharma, parent: Veridian Holdings, domains: [veridian.test], classification: client_side, sector: Pharma}
+  - {name: Veridian Oncology, parent: Veridian Holdings, domains: [veridian-onc.test], classification: client_side, sector: Pharma}
+  - {name: Marlowe Biosciences, domains: [marlowe-bio.test], classification: client_side, sector: Pharma}
+  - {name: Halcyon Therapeutics, domains: [halcyon-tx.test], classification: client_side, sector: Pharma}
+  - {name: Corvane Health, domains: [corvane.test], classification: client_side, sector: Pharma}
+  - {name: Ostrava Rare Medicines, domains: [ostrava-rare.test], classification: client_side, sector: Pharma}
+  - {name: Northwind Foods, domains: [northwind-foods.test], classification: client_side, sector: CPG}
+  - {name: Hollis & Grange Foods, domains: [hollisgrange.test], classification: client_side, sector: CPG}
+  - {name: Bramblecrest Home, domains: [bramblecrest.test], classification: client_side, sector: CPG}
+  - {name: Lumen & Field, domains: [lumenfield.test], classification: client_side, sector: CPG}
+  - {name: Acme Motors, domains: [acmemotors.test], classification: client_side, sector: Automotive}
+  - {name: Kestrel Partners, domains: [kestrel-partners.test], classification: agency}
+  - {name: Brightline Search Consultants, domains: [brightline-search.test], classification: agency}
+  - {name: Ashford University, domains: [ashford-university.test], classification: non_corporate}
+
+# Default competitor lists per sector / sub-sector, so no case study ships without one (PRD §4).
+sector_default_competitors:
+  "Pharma/Oncology": [Veridian Pharma, Marlowe Biosciences, Halcyon Therapeutics]
+  "Pharma/Rare disease": [Ostrava Rare Medicines, Veridian Pharma]
+  "Pharma/Health services": [Corvane Health]
+  "CPG/Snacks": [Hollis & Grange Foods]
+  "CPG/Home care": [Lumen & Field]
+  "CPG/Personal care": [Bramblecrest Home]
+
+free_email_domains: [gmail.com, googlemail.com, outlook.com, hotmail.com, live.com, msn.com, yahoo.com, ymail.com, aol.com, icloud.com, me.com, mac.com, proton.me, protonmail.com, gmx.com, gmx.net, mail.com, yandex.com, zoho.com, hey.com, fastmail.com]
+disposable_email_domains: [mailinator.com, guerrillamail.com, 10minutemail.com, tempmail.com, temp-mail.org, trashmail.com, yopmail.com, sharklasers.com, getnada.com, dispostable.com, maildrop.cc]
